@@ -11,10 +11,12 @@
 		04435BD830D35DDD00920A7B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435BD730D35DDD00920A7B /* ContentView.swift */; };
 		04435BDA30D35DDF00920A7B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04435BD930D35DDF00920A7B /* Assets.xcassets */; };
 		04435BDD30D35DDF00920A7B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04435BDC30D35DDF00920A7B /* Preview Assets.xcassets */; };
-		04435BE730D35DDF00920A7B /* NewsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435BE630D35DDF00920A7B /* NewsTests.swift */; };
+		04435BE730D35DDF00920A7B /* FixtureClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435BE630D35DDF00920A7B /* FixtureClientTests.swift */; };
 		04435BF130D35DDF00920A7B /* NewsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435BF030D35DDF00920A7B /* NewsUITests.swift */; };
 		04435BF330D35DDF00920A7B /* NewsUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435BF230D35DDF00920A7B /* NewsUITestsLaunchTests.swift */; };
 		04435C0130D35E2C00920A7B /* NewsKit in Frameworks */ = {isa = PBXBuildFile; productRef = 04435C0030D35E2C00920A7B /* NewsKit */; };
+		04435C0530D3642800920A7B /* FixtureLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435C0430D3642800920A7B /* FixtureLibrary.swift */; };
+		04435C0730D3657300920A7B /* FixtureClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04435C0630D3657300920A7B /* FixtureClient.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -41,10 +43,12 @@
 		04435BD930D35DDF00920A7B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		04435BDC30D35DDF00920A7B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		04435BE230D35DDF00920A7B /* NewsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		04435BE630D35DDF00920A7B /* NewsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsTests.swift; sourceTree = "<group>"; };
+		04435BE630D35DDF00920A7B /* FixtureClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureClientTests.swift; sourceTree = "<group>"; };
 		04435BEC30D35DDF00920A7B /* NewsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		04435BF030D35DDF00920A7B /* NewsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsUITests.swift; sourceTree = "<group>"; };
 		04435BF230D35DDF00920A7B /* NewsUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		04435C0430D3642800920A7B /* FixtureLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureLibrary.swift; sourceTree = "<group>"; };
+		04435C0630D3657300920A7B /* FixtureClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureClient.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,7 +102,8 @@
 			children = (
 				04435BD530D35DDD00920A7B /* NewsApp.swift */,
 				04435BD730D35DDD00920A7B /* ContentView.swift */,
-				04435BD930D35DDF00920A7B /* Assets.xcassets */,
+				04435C0330D3641800920A7B /* Resources */,
+				04435C0230D3641000920A7B /* Fixtures */,
 				04435BDB30D35DDF00920A7B /* Preview Content */,
 			);
 			path = News;
@@ -115,7 +120,7 @@
 		04435BE530D35DDF00920A7B /* NewsTests */ = {
 			isa = PBXGroup;
 			children = (
-				04435BE630D35DDF00920A7B /* NewsTests.swift */,
+				04435BE630D35DDF00920A7B /* FixtureClientTests.swift */,
 			);
 			path = NewsTests;
 			sourceTree = "<group>";
@@ -127,6 +132,23 @@
 				04435BF230D35DDF00920A7B /* NewsUITestsLaunchTests.swift */,
 			);
 			path = NewsUITests;
+			sourceTree = "<group>";
+		};
+		04435C0230D3641000920A7B /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				04435C0430D3642800920A7B /* FixtureLibrary.swift */,
+				04435C0630D3657300920A7B /* FixtureClient.swift */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		04435C0330D3641800920A7B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				04435BD930D35DDF00920A7B /* Assets.xcassets */,
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -265,6 +287,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04435C0730D3657300920A7B /* FixtureClient.swift in Sources */,
+				04435C0530D3642800920A7B /* FixtureLibrary.swift in Sources */,
 				04435BD830D35DDD00920A7B /* ContentView.swift in Sources */,
 				04435BD630D35DDD00920A7B /* NewsApp.swift in Sources */,
 			);
@@ -274,7 +298,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				04435BE730D35DDF00920A7B /* NewsTests.swift in Sources */,
+				04435BE730D35DDF00920A7B /* FixtureClientTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
